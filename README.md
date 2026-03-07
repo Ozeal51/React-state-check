@@ -1,16 +1,83 @@
-# React + Vite
+# React State Checkpoint
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a React application that demonstrates the use of **Class-based Components**, **State management**, and **Lifecycle methods**. It features a profile card with a toggle visibility button and a timer that tracks the time since the component was mounted.
 
-Currently, two official plugins are available:
+## Table of Contents
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- [Features](#features)
+- [Technologies Used](#technologies-used)
+- [Project Structure](#project-structure)
+- [Setup and Installation](#setup-and-installation)
+- [Core Concepts Demonstrated](#core-concepts-demonstrated)
+  - [Class-Based Components](#class-based-components)
+  - [State Management](#state-management)
+  - [Lifecycle Methods](#lifecycle-methods)
 
-## React Compiler
+## Features
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- **Profile Card**: Displays a person's full name, bio, image, and profession.
+- **Toggle Button**: Allows the user to show or hide the profile card.
+- **Mount Timer**: Automatically tracks and displays the elapsed time since the component was mounted.
+- **Responsive Design**: Styled with CSS for a clean and modern look.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React**: Frontend library for building the user interface.
+- **Vite**: Modern build tool for fast development and optimized production builds.
+- **JavaScript (ES6+)**: Modern JavaScript syntax and features.
+- **CSS3**: For styling and layout.
+
+## Project Structure
+
+- `src/App.jsx`: The main class-based component containing the logic and UI.
+- `src/App.css`: Custom styles for the application.
+- `src/main.jsx`: The entry point for the React application.
+
+## Setup and Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. **Navigate to the project directory**:
+   ```bash
+   cd react-state-checkpoint
+   ```
+
+3. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+4. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+5. **Open your browser** and go to `http://localhost:5173`.
+
+## Core Concepts Demonstrated
+
+### Class-Based Components
+The main application is built using a class-based structure, which was the standard before the introduction of React Hooks.
+
+```javascript
+class App extends Component {
+  constructor(props) {
+    super(props);
+    this.state = { /* ... */ };
+  }
+  // ...
+}
+```
+
+### State Management
+The application uses the `this.state` object and `this.setState()` method to manage dynamic data such as profile visibility and the timer counter.
+
+### Lifecycle Methods
+- **`componentDidMount()`**: Used to initialize the interval timer when the component first appears in the DOM.
+- **`componentWillUnmount()`**: Used to clear the interval timer to ensure no memory leaks occur when the component is removed.
+
+---
+Created as part of the React State Checkpoint at GOMYCODE.
